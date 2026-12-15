@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>댕크야드 / DANK YARD</title>
+<meta name="claude:search" content="One-page homepage draft for a Korean craft beer brewery-style venue in a Seoul neighborhood, in Korean and English. Visitors read a spotlight on the house lager, the brand story, an owner profile, this month's tap list, a local section on where the beers come from, a culture section of music nights and house rituals, a collaborations section of past brand events, and opening hours with map links. Dark charcoal poster look with night photos and hand-drawn totem-pole guardian illustrations in green, orange and cream. A small business landing page or venue website.">
+<meta name="description" content="가장 한국적인 외국 양조장, 해방촌 댕크야드. 매달 바뀌는 한국 맥주. The most Korean foreign brewery in Liberation Village, Seoul.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#221e1d;--deep:#181514;--cream:#f2ead9;--mute:#bdb3a2;--green:#00603a;--orange:#f37021;--line:#3a3432}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h2{font-size:clamp(32px,5vw,48px)}
+.en{color:var(--mute);font-size:15px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,9vw,112px) 0}
+.ph{border-radius:16px;object-fit:cover;width:100%}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:rgba(24,21,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Black Han Sans";font-size:22px}
+.brand img{width:36px;height:36px;border-radius:4px}
+.brand .slash{color:var(--orange)}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px;color:var(--mute)}
+nav a:hover{color:var(--cream);background:var(--line)}
+@media(max-width:700px){nav{order:3;width:100%;margin:0 -12px 6px}}
+
+/* hero */
+.hero{padding:clamp(32px,5vw,64px) 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em}
+.hero h1 span{color:var(--orange)}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.trow h1{font-size:clamp(36px,4.6vw,66px);white-space:nowrap}
+.trow img{flex:none;width:clamp(80px,9.5vw,148px);height:auto;border-radius:10px;border:2px solid var(--line)}
+.hero .lead{font-size:clamp(17px,1.8vw,20px);margin:22px 0 6px;max-width:30em}
+.hero .en{font-size:16px;margin:0 0 28px}
+.hero .ph{aspect-ratio:4/5;max-height:640px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.o{background:var(--orange);color:#1b1312}
+.btn.g{border:2px solid var(--cream)}
+.hours{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--mute);font-size:15px}
+.hours b{color:var(--cream)}
+.band{margin-top:clamp(32px,5vw,56px);background:var(--green);padding:18px 0;font-family:"Black Han Sans";font-size:clamp(18px,2.4vw,26px);white-space:nowrap;overflow:hidden}
+.band div{display:inline-block;animation:slide 40s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.band div{animation:none}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .ph{aspect-ratio:4/3}}
+
+/* signature */
+.sig-sec{background:var(--orange);color:#1b1312}
+.sig-sec .en{color:#4a2410}
+.sig-sec .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.sig-sec .ph{aspect-ratio:4/5;max-height:620px}
+.sig-sec .kick{display:inline-block;background:#1b1312;color:var(--cream);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;margin-bottom:18px}
+.sig-sec h2{font-size:clamp(44px,7vw,80px)}
+.sig-sec .sub{font-family:"Black Han Sans";font-size:clamp(22px,3vw,30px);margin:6px 0 20px}
+.sig-sec .lead{font-size:clamp(17px,1.8vw,19px);max-width:32em}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px;margin:26px 0}
+.spec div{background:var(--cream);border-radius:12px;padding:14px 16px}
+.spec span{display:block;font-size:13px;color:#6b625a}
+.spec b{font-size:18px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.facts li{border-top:2px solid #1b1312;padding-top:10px}
+.facts b{display:block}
+@media(max-width:820px){.sig-sec .grid{grid-template-columns:minmax(0,1fr)}.sig-sec .ph{aspect-ratio:4/3}}
+
+/* about */
+.about{background:var(--cream);color:#221e1d}
+.about .en{color:#6b625a}
+.about .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.about blockquote{margin:22px 0 10px;font-size:clamp(20px,2.4vw,26px);font-weight:700;line-height:1.5}
+.about p{max-width:34em}
+.about .ph{aspect-ratio:16/10;margin-bottom:32px}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--green)}
+.tl li{position:relative;padding:0 0 26px 26px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--cream);border:3px solid var(--green)}
+.tl li:last-child::before{background:var(--orange);border-color:var(--orange)}
+.tl b{display:block;font-family:"Black Han Sans";font-size:22px;color:var(--green);font-weight:400}
+.tl li:last-child b{color:#c4520f}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.who span{background:#221e1d;color:var(--cream);padding:6px 14px;border-radius:999px;font-size:14px}
+@media(max-width:820px){.about .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* owner */
+.owner{background:var(--deep)}
+.owner .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.owner .face{border-radius:16px;width:100%;aspect-ratio:1;object-fit:cover}
+.owner .cap{color:var(--mute);font-size:13px;margin-top:10px}
+.owner q{display:block;font-family:"Black Han Sans";font-size:clamp(26px,3.6vw,40px);line-height:1.3;margin:18px 0 8px;quotes:none}
+.owner .lead{font-size:clamp(17px,1.8vw,19px);max-width:34em}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:28px}
+.roles div{border:1px solid var(--line);border-radius:14px;padding:18px}
+.roles h3{font-size:22px;color:var(--orange);margin-bottom:6px}
+.roles p{margin:0;font-size:15px}
+.path{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px;font-weight:700}
+.path span{background:var(--green);padding:6px 14px;border-radius:999px;font-size:14px}
+.path i{color:var(--orange);font-style:normal}
+@media(max-width:820px){.owner .grid{grid-template-columns:minmax(0,1fr)}.owner .face{max-width:320px}}
+
+/* beer */
+.beer .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:end;margin-bottom:28px}
+.beer .top p{margin:8px 0 0;color:var(--orange);font-weight:700}
+.beer .top .ph{aspect-ratio:4/3}
+.taps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 40px}
+.taps li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.taps .n{grid-column:1;grid-row:1;font-family:"Black Han Sans";color:var(--orange);font-size:18px;padding-top:2px}
+.taps h3{grid-column:2;grid-row:1;font-size:21px}
+.taps .meta{grid-column:2;color:var(--mute);font-size:14px}
+.taps .note{grid-column:2;font-size:14px}
+.taps .p{grid-column:3;grid-row:1;font-weight:700;font-size:17px}
+.taps li.sig{background:linear-gradient(90deg,rgba(0,96,58,.35),transparent);padding-left:10px;margin-left:-10px}
+.next{margin-top:22px;padding:16px 18px;border:1px dashed var(--mute);border-radius:10px;font-size:15px}
+.next b{color:var(--orange)}
+.food{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:48px}
+.food>div{background:var(--deep);border-radius:16px;overflow:hidden}
+.food .ph{border-radius:0;aspect-ratio:3/2}
+.food .t{padding:22px}
+.food h3{font-size:24px;margin-bottom:10px}
+.food ul{margin:0;padding-left:18px;color:var(--mute)}
+@media(max-width:820px){.beer .top{grid-template-columns:minmax(0,1fr)}}
+
+/* local */
+.local{background:var(--green)}
+.local .en{color:#cfe6d9}
+.local .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.local .lead{font-size:clamp(17px,1.8vw,19px);max-width:32em}
+.bars{margin:28px 0 0;display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:4px;background:var(--cream)}
+.bar.h i{background:var(--orange)}
+.bar b{text-align:right}
+.local .js{background:var(--bg);border-radius:20px;padding:12px}
+.bobu{margin-top:clamp(48px,7vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.bobu article{background:rgba(0,0,0,.22);border-radius:16px;overflow:hidden}
+.bobu .ph{border-radius:0;aspect-ratio:3/2}
+.bobu .t{padding:22px}
+.bobu h3{font-size:26px;margin-bottom:8px}
+.bobu .d{color:var(--orange);font-weight:700;font-size:14px;margin-bottom:4px}
+.bobu p{margin:0 0 6px}
+@media(max-width:820px){.local .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* culture */
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:32px}
+.events article{background:var(--deep);border-radius:16px;overflow:hidden}
+.events .ph{border-radius:0;aspect-ratio:1}
+.events .t{padding:20px}
+.events h3{font-size:24px;margin-bottom:6px}
+.events .d{color:var(--orange);font-weight:700;font-size:14px;margin-bottom:4px}
+.events p{margin:0 0 6px}
+.collab{background:var(--cream);color:#221e1d}
+.collab .en{color:#6b625a}
+.collab .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.collab .lead{font-size:clamp(17px,1.8vw,19px);max-width:34em;margin:14px 0 4px}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:32px}
+.clist article{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.clist .ph{border-radius:0;aspect-ratio:4/5}
+.clist .t{padding:20px}
+.clist .d{color:#c4520f;font-weight:700;font-size:14px;margin-bottom:4px}
+.clist h3{font-size:24px;margin-bottom:6px}
+.clist p{margin:0 0 6px}
+.offer{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.offer span{background:var(--green);color:var(--cream);padding:8px 16px;border-radius:999px;font-size:15px;font-weight:700}
+.collab .btn.o{color:#1b1312}
+.rit{background:var(--orange);color:#1b1312}
+.rit .en{color:#4a2410}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:32px}
+.cards article{background:var(--cream);border-radius:16px;padding:26px}
+.cards h3{font-size:28px;margin-bottom:10px}
+.cards p{margin:0 0 8px}
+.cards img{width:96px;border-radius:6px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.small{font-size:13px;color:#6b625a}
+
+/* visit */
+.visit .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.visit dl{margin:24px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 24px;font-size:17px}
+.visit dt{color:var(--mute)}
+.visit dd{margin:0}
+.map{background:var(--green);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.map h3{font-size:30px}
+.map .btn{justify-content:center}
+@media(max-width:820px){.visit .grid{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--deep);padding:36px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.png" alt="">댕크야드 <span class="slash">/</span> DANK YARD</a>
+    <nav aria-label="메뉴">
+      <a href="#hbc">해방촌을 마셔라</a>
+      <a href="#about">이야기</a>
+      <a href="#owner">만드는 사람</a>
+      <a href="#beer">이달의 맥주</a>
+      <a href="#local">로컬 Local</a>
+      <a href="#culture">문화 Culture</a>
+      <a href="#collab">협업</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="trow"><h1>가장 한국적인<br><span>외국 양조장</span></h1><img src="img/face.png" width="800" height="800" alt="댕크야드 장승 로고"></div>
+      <p class="lead">지역의 맥주를 소개하고, 그 맥주에 문화를 페어링하고, 오는 사람을 반깁니다.</p>
+      <p class="en">We introduce local beer, pair it with culture, and welcome you home.<br>Liberation Village (Haebangchon), Seoul.</p>
+      <div class="cta">
+        <a class="btn o" href="#beer">이달의 맥주 보기</a>
+        <a class="btn g" href="https://www.instagram.com/dankyard_kr/">Instagram @dankyard_kr</a>
+      </div>
+      <div class="hours"><span><b>금 · 토 · 일</b> 18:00 – 24:00</span><span>Fri · Sat · Sun 6pm – midnight</span></div>
+    </div>
+    <img class="ph" src="img/hero.jpg" width="924" height="755" style="aspect-ratio:924/755;max-height:none" alt="해방촌 댕크야드 원목 테이블 앞에 모여 웃고 있는 오너와 친구들">
+  </div>
+  <div class="band" aria-hidden="true"><div>동네마다 장승이 다르듯, 동네마다 맥주가 다르다 · Every village has its guardian, every village has its beer · 일주일에서 해방 · 동네마다 장승이 다르듯, 동네마다 맥주가 다르다 · Every village has its guardian, every village has its beer · 일주일에서 해방 ·&nbsp;</div></div>
+</section>
+
+<section class="sig-sec" id="hbc">
+  <div class="wrap grid">
+    <img class="ph" src="img/p09.jpg" width="788" height="1000" alt="비 오는 창가에 놓인 해방촌을 마셔라 맥주병과 잔">
+    <div>
+      <span class="kick">2026 서울마이소울 1차 선정 · Seoul My Soul</span>
+      <h2>해방촌을 마셔라</h2>
+      <p class="sub">Drink HBC · Dank YARD Lager</p>
+      <p class="lead">동네 이름을 그대로 담은, 댕크야드가 만든 해방촌의 맥주. 라임 향이 스치는 가벼운 라거라 첫 잔으로도, 마지막 잔으로도 편안합니다.</p>
+      <p class="en">Named after the neighborhood itself — our own Haebangchon lager. A light, lime-kissed pour that works as your first glass or your last.</p>
+      <div class="spec">
+        <div><span>스타일 Style</span><b>Lager</b></div>
+        <div><span>도수 ABV</span><b>5.2%</b></div>
+        <div><span>향 Notes</span><b>Lime · Drinkable</b></div>
+        <div><span>매장 Glass</span><b>11,000원</b></div>
+      </div>
+      <ul class="facts">
+        <li><b>서울마이소울 등록 서울맥주</b>서울시 서울 브랜드 굿즈 공모 1차에 선정되어, 서울의 맥주로 소개합니다.<br><span class="en">Selected in the first round of Seoul's city-brand goods program.</span></li>
+        <li><b>보부상의 첫 보따리</b>2027년, 오너가 한복을 입고 다른 동네로 나갈 때 가장 먼저 들고 가는 맥주입니다.<br><span class="en">The first beer our owner carries to other neighborhoods in 2027.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div>
+      <h2>해방촌의 장승,<br>고향 같은 한 잔</h2>
+      <blockquote>동네마다 장승이 다르듯, 동네마다 맥주가 다릅니다. 그 맥주를 한복 입은 우리가 소개합니다.</blockquote>
+      <p class="en">Just as every village has its own guardian totem, every village has its own beer. We introduce them to you, dressed in hanbok.</p>
+      <p>장승은 동네를 지키고, 오는 사람을 반깁니다. 광복 뒤 고향을 떠나온 사람들이 모여 만든 동네, 해방촌. 이국적인 이 골목 2층에서 가장 한국적인 것을 보여 드립니다.</p>
+      <p class="en">Haebangchon, "Liberation Village", grew from people who found a new home after 1945. On a second floor in its streets, we pour the most Korean thing we know.</p>
+    </div>
+    <div>
+      <img class="ph" src="img/p43.jpg" width="1000" height="1000" loading="lazy" alt="LP 선반과 식물 사이에서 체스를 두는 손님들">
+      <h3 style="font-size:28px;margin-bottom:22px">로컬이 곧 랜드마크 <span class="en">Local is the landmark</span></h3>
+      <ol class="tl">
+        <li><b>2021</b>하남 미사에서 첫 문을 열다. 그 동네를 대표하는 맥주집이 되고 싶어 처음부터 장승을 로고로 삼았습니다.<br><span class="en">Opened in Misa, Hanam, with a jangseung as our logo from day one.</span></li>
+        <li><b>2023</b>더 나은 공간으로 이사하다.<br><span class="en">Moved to a better space.</span></li>
+        <li><b>2025.08</b>Back to 해방촌. 운영자의 20대가 전부 있던 동네로 돌아왔습니다.<br><span class="en">Back to Haebangchon, the neighborhood of our owner's twenties.</span></li>
+        <li><b>2026.12</b>장승이 서다. 7년을 기다려 초심을 눈에 보이게 만들었습니다.<br><span class="en">The guardian stands. Seven years on, our first idea, made visible.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="owner" id="owner">
+  <div class="wrap grid">
+    <div>
+      <img class="face" src="img/owner.jpg" width="760" height="700" loading="lazy" style="aspect-ratio:760/700" alt="맥주잔을 들고 웃는 댕크야드 오너">
+      <p class="cap"><img src="img/face.png" width="28" height="28" alt="" style="display:inline-block;vertical-align:middle;border-radius:4px;margin-right:8px">댕크야드 오너 · Owner of Dank Yard</p>
+    </div>
+    <div>
+      <h2>만드는 사람</h2>
+      <p class="en" style="font-size:17px;margin:8px 0 0">The person behind the bar</p>
+      <q>"술이라기보단 삶이고 싶습니다."</q>
+      <p class="en">"Less a drink, more a way of life."</p>
+      <p class="lead">호주 멜버른 출신의 DJ, 양조사, 바텐더. 코로나로 한국에 돌아와 아무 연고 없던 하남에서 댕크야드를 열었습니다. 그리고 20대를 전부 보낸 해방촌으로 돌아왔습니다. 변화보다는 깊이, 새로움보다는 진한 익숙함 속의 편안함. 온고지신의 자세로, 신선한 크래프트비어를 편안하게 마실 수 있는 곳의 기준이 되고 싶습니다.</p>
+      <p class="en">A DJ, brewer and bartender from Melbourne. Home in Korea during COVID, Dank Yard opened in Hanam with no connections, and has now come back to Haebangchon, home through every year of the owner's twenties. Depth over change, deep familiarity over novelty: a place to simply enjoy fresh craft beer, comfortably.</p>
+      <div class="roles">
+        <div><h3>양조사 Brewer</h3><p>매달 한국의 동네 맥주를 직접 맛보고 고릅니다.</p></div>
+        <div><h3>DJ</h3><p>이탈리아·브라질풍 발레아릭. 그달의 맥주에 어울리는 음악을 함께 큐레이션합니다.</p></div>
+        <div><h3>바텐더 Bartender</h3><p>바 뒤에서 직접 따르고, 오는 사람을 먼저 반깁니다.</p></div>
+        <div><h3>보부상 Peddler</h3><p>2027년부터 한복을 입고 동네 맥주를 들고 다른 동네로 나갑니다.</p></div>
+      </div>
+      <div class="path"><span>Melbourne</span><i>→</i><span>하남 Hanam</span><i>→</i><span>해방촌 Haebangchon</span><i>→</i><span>보부상의 길 2027</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="beer" id="beer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2>이달의 한국 맥주 <span style="color:var(--orange)">12월</span></h2>
+        <p>양조사 출신 오너가 매달 고른 리스트 · Curated monthly by our brewer-owner</p>
+        <span class="en">가격 단위 원 · Prices in KRW</span>
+      </div>
+      <img class="ph" src="img/p30.jpg" width="987" height="1000" loading="lazy" alt="탭에서 맥주를 따르는 손">
+    </div>
+    <ul class="taps" id="taps"></ul>
+    <p class="next"><b>NEXT</b> 다음 탭 대기 중 · On deck for the next tap — <b style="color:var(--cream)">더푸룻: 캠벨포도</b> 일산 Ilsan · Fruit Sour 4.0% · 15,000</p>
+
+    <div class="food">
+      <div><img class="ph" src="img/p18.jpg" width="945" height="1000" loading="lazy" alt="맥주 네 잔과 함께 놓인 플레이트"><div class="t"><h3>외국 상차림 <span class="en">Brewery table</span></h3><ul><li>4가지 소시지 Four sausages</li><li>토마토 포크 스튜 · 칠리 콘 카르네 Stews</li><li>타르타르 치아바타 Tartare ciabatta</li><li>그릴드 알배추 샐러드 · 댕크야드 포테이토</li></ul></div></div>
+      <div><img class="ph" src="img/p31.jpg" width="937" height="1000" loading="lazy" alt="소스를 곁들인 시즈닝 닭껍질 튀김"><div class="t"><h3>한국 상차림 <span class="en">Korean table</span></h3><ul><li>기본상: 한국식 과자 (무료) Korean snacks, on the house</li><li>한국식 돼지갈비 Korean pork galbi</li><li>가래떡 구이와 조청 Grilled rice cake & grain syrup</li><li>곶감 치즈 Dried persimmon & cheese</li></ul></div></div>
+      <div><div class="t"><h3>무알콜 <span class="en">Non-alc</span></h3><ul><li>식혜 Sikhye · 4,000</li><li>모히또 Mojito · 20,000</li><li>망고라씨 Mango lassi · 10,000</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="local">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h2>동네마다 장승이 다르듯,<br>동네마다 맥주가 다르다</h2>
+        <p class="en" style="font-size:17px;margin:10px 0 18px">Every village has its own guardian. Every village has its own beer.</p>
+        <p class="lead">우리는 맥주를 고를 때 "어느 동네 맥주인가"부터 봅니다. 이번 달 탭에는 이런 동네들이 올라와 있어요.</p>
+        <p class="en">We pick our beer by where it's from. This month, the taps come from:</p>
+        <div class="bars" id="bars"></div>
+      </div>
+      <div class="js"><img src="jangseung.jpg" width="1000" height="973" loading="lazy" alt="맥주병 보따리를 멘 서울보부상 장승과 맥주잔을 든 해방촌지킴이 장승"></div>
+    </div>
+
+    <div class="bobu">
+      <article>
+        <div class="t">
+          <p class="d">2027 · 곧 출발</p>
+          <h3>맥주 보부상이 길을 나섭니다</h3>
+          <p>2027년부터 오너가 한복을 입고, 동네 맥주를 보따리에 담아 다른 동네로 찾아갑니다. 첫 보따리에는 해방촌을 마셔라가 들어갑니다.</p>
+          <p class="en">From 2027, our owner heads out in hanbok, carrying local beer to other neighborhoods. First in the bundle: Drink HBC.</p>
+          <p class="en">일정은 인스타그램에서 알려 드려요 · Dates on Instagram</p>
+        </div>
+      </article>
+      <article>
+        <img class="ph" src="img/p13.jpg" width="1000" height="1000" loading="lazy" alt="해방촌을 마셔라 병을 들고 웃는 세 사람">
+        <div class="t">
+          <p class="d">2026.11 · 로컬 페어링</p>
+          <h3>마포 챕터 × 댕크야드</h3>
+          <p>맥주는 해방촌 댕크야드, 케밥은 마포 챕터. 동네와 동네를 잇는 페어링.</p>
+          <p class="en">Beer from Haebangchon, kebab from Mapo — pairing one neighborhood with another.</p>
+        </div>
+      </article>
+      <article>
+        <div class="t">
+          <p class="d">2025.11 · 해방촌 · 비어 요가</p>
+          <h3>비어 요가 Beer Yoga</h3>
+          <p>해방촌 초입 골목, 오후 햇살 아래에서 맥주 한 모금과 호흡을 함께한 요가 플로우. 란 요가와 함께했습니다.</p>
+          <p class="en">Beer Yoga (Surya Ritual): a sunny afternoon flow of breath and beer, with Ran Yoga.</p>
+        </div>
+      </article>
+      <article>
+        <div class="t">
+          <p class="d">2026.09 · 해방촌</p>
+          <h3>블락파티 · 해방위크</h3>
+          <p>올해 처음 해방촌 블락파티와 해방위크에 함께했습니다. 뮤지션, 손님, 맥주가 한데 모여 음악과 로컬을 뒷받침한 한 주.</p>
+          <p class="en">Our first Haebangchon block party and Haebang Week: musicians, neighbors and beer, together for the local scene.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="culture">
+  <div class="wrap">
+    <h2>맥주에 문화를 페어링합니다</h2>
+    <p class="en" style="font-size:17px;margin:10px 0 0">We pair beer with culture — music, games and the people who bring them.</p>
+    <div class="events">
+      <article>
+        <img class="ph" src="img/p02.jpg" width="984" height="1000" loading="lazy" alt="리스닝 세션 날 댕크야드의 밤">
+        <div class="t"><p class="d">2026.12 · 리스닝 세션</p><h3>카가미 리스닝 세션</h3><p>애정하는 뮤지션 카가미의 음악을 함께 들은 토요일 밤.</p><p class="en">A Saturday night listening session with KAGAMI.</p></div>
+      </article>
+      <article>
+        <img class="ph" src="img/p44.jpg" width="1000" height="1000" loading="lazy" alt="DJ 부스 옆에서 웃는 두 디제이">
+        <div class="t"><p class="d">2026.09 · DJ 나이트</p><h3>고베 · 오사카에서 온 친구들</h3><p>일본 디제이 친구들이 해방촌에 와서 들려준 토요일 밤의 음악.</p><p class="en">DJ friends from Kobe and Osaka, straight from the airport to our decks.</p></div>
+      </article>
+      <article>
+        <img class="ph" src="img/p50.jpg" width="1000" height="1000" loading="lazy" alt="창가 자리에서 체스를 두는 손님들">
+        <div class="t"><p class="d">체스 나이트</p><h3>크래프트비어 × 체스</h3><p>서울체스클럽과 함께, 맥주 한 잔에 체스 한 판.</p><p class="en">Craft beer meets chess, with Seoul Chess Club.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="collab" id="collab">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>다양한 협업 제안</h2>
+        <p class="en" style="font-size:17px;margin:8px 0 0">Collaborations</p>
+        <p class="lead">브랜드, 공간, 행사에 맞는 한국 맥주와 음악을 골라 페어링합니다. 매장 밖에서도, 매장 안에서도.</p>
+        <p class="en">We pair Korean craft beer and music with brands, spaces and events — on the road or at our place.</p>
+      </div>
+      <a class="btn o" href="https://www.instagram.com/dankyard_kr/">협업 문의 · Instagram DM</a>
+    </div>
+    <div class="offer"><span>맥주 큐레이션 Beer curation</span><span>DJ · 음악 페어링 Music pairing</span><span>팝업 Pop-up</span><span>브랜드 행사 Brand events</span></div>
+    <div class="clist">
+      <article>
+        <img class="ph" src="img/c26.jpg" width="890" height="900" loading="lazy" alt="더현대 판교 VIP 공간에서 해방촌을 마셔라와 함께 웃는 오너">
+        <div class="t"><p class="d">2026.10.17–18 · 더현대 판교</p><h3>더현대 판교 VIP Club YP 하우스 5주년</h3><p>VIP 공간에서 해방촌을 마셔라와 댕크야드의 음악을 페어링했습니다.</p><p class="en">Pouring Drink HBC with Dank Yard music for The Hyundai Pangyo's VIP Club anniversary.</p></div>
+      </article>
+      <article>
+        <img class="ph" src="img/c68.jpg" width="682" height="900" loading="lazy" alt="카포 생맥주 티셔츠 팝업 포스터">
+        <div class="t"><p class="d">2026.08 매주 금·토·일 · 해방촌</p><h3>카포 × 댕크야드 팝업</h3><p>카포의 생맥주 티셔츠 팝업과 해방촌을 마셔라 세트 메뉴를 한 달 동안 함께했습니다.</p><p class="en">A month-long draft-beer T-shirt pop-up with CAPO, plus a Drink HBC set.</p></div>
+      </article>
+      <article>
+        <img class="ph" src="img/c85.jpg" width="720" height="900" loading="lazy" alt="노이치 브라질레이라 vol.3 포스터">
+        <div class="t"><p class="d">2026.07.12 · 해방촌</p><h3>노이치 브라질레이라 vol.3</h3><p>삼비스타 6명과 DJ 3명이 함께한 브라질 삼바 '호다 지 삼바'. 행사에 맞춘 맥주를 따로 준비했습니다.</p><p class="en">A Roda de Samba with six sambistas and three DJs, with beer chosen for the night.</p></div>
+      </article>
+      <article>
+        <div class="t"><p class="d">2026.05 · 캠핑 브랜드 행사</p><h3>아웃 오브 서울 캠핑 행사</h3><p>캠핑 브랜드 행사의 음료 파트를 맡아 댕크야드 맥주를 냈습니다. 맥주가 삶의 한 영역이 되는 여유의 순간을 나눴습니다.</p><p class="en">Official drinks partner at an outdoor camping-brand event with Out of Seoul.</p></div>
+      </article>
+      <article>
+        <div class="t"><p class="d">2025.03 · VIP 행사</p><h3>MCM × 카시나 × 댕크야드 × Mr Hong</h3><p>MCM과 카시나의 VIP 행사에서 진짜 크래프트비어 라이프를 소개했습니다.</p><p class="en">Introducing real craft beer life at a VIP event with MCM, Kasina and Mr Hong.</p></div>
+      </article>
+      <article>
+        <div class="t"><p class="d">2023.02 · 하남 시절</p><h3>FKJ가 마신 댕크야드 맥주</h3><p>프랑스 뮤지션 FKJ가 하남 댕크야드의 맥주를 즐겼습니다. 맥주는 취함이 아니라 취미이자 음식이고 문화라는 믿음은 그때부터였습니다.</p><p class="en">French musician FKJ enjoyed our beer back in the Hanam days.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rit" id="ritual">
+  <div class="wrap">
+    <h2>댕크야드에서만 하는 것</h2>
+    <p class="en" style="font-size:17px;margin:8px 0 0">Little rituals you'll only find here</p>
+    <div class="cards">
+      <article><img src="img/mapae.jpg" width="472" height="700" loading="lazy" alt="맥주잔 세 개가 그려진 댕크야드 마패"><h3>마패 Mapae</h3><p>1층 입구에서 마패를 집어 2층으로 들고 오세요. 오늘 밤 자리 통행증입니다.</p><p class="small">Grab a mapae pass at the street door and bring it upstairs. It's your seat pass for the night.</p></article>
+      <article><h3>이리 오너라!</h3><p>주문할 때 "이리 오너라!" 하고 불러 주시면 작은 선물이 있어요.</p><p class="small">Call out "Iri onera!" when you order, and a little gift is waiting for you.</p></article>
+      <article><h3>해방 타임</h3><p>밤마다 한 번, 종이 울리면 오너가 고른 한 곡과 함께 다 같이 "해방!" 하고 건배합니다.</p><p class="small">Once a night the bell rings, one song plays, and the whole room toasts: "Haebang!" — freedom from the week.</p></article>
+      <article><h3>장승 마을</h3><p>방문하면 @dankyard_kr을 태그해 주세요. 리포스트하고 '장승 마을' 주민으로 모십니다.</p><p class="small">Tag @dankyard_kr on your story and become a resident of our Jangseung Village.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div>
+      <h2>오시는 길</h2>
+      <p class="en" style="font-size:17px;margin:8px 0 0">Visit us</p>
+      <dl>
+        <dt>주소</dt><dd>서울시 용산구 신흥로5길 11, 2층<br><span class="en">2F, 11 Sinheung-ro 5-gil, Yongsan-gu, Seoul</span></dd>
+        <dt>영업</dt><dd>금 · 토 · 일 18:00 – 24:00<br><span class="en">Fri – Sun, 6pm – midnight</span></dd>
+        <dt>인스타</dt><dd><a href="https://www.instagram.com/dankyard_kr/">@dankyard_kr</a></dd>
+      </dl>
+    </div>
+    <div class="map">
+      <h3>길 찾기 <span class="en" style="color:#cfe6d9">Directions</span></h3>
+      <a class="btn o" href="https://map.naver.com/p/search/%EB%8C%95%ED%81%AC%EC%95%BC%EB%93%9C">네이버 지도 Naver Map</a>
+      <a class="btn g" href="https://www.google.com/maps/search/?api=1&amp;query=11+Sinheung-ro+5-gil+Yongsan-gu+Seoul">Google Maps</a>
+      <p style="margin:6px 0 0;font-size:14px;color:#cfe6d9">1층 입구에서 마패를 챙겨 2층으로 올라오세요.<br>Pick up your mapae downstairs and come up to the 2nd floor.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>댕크야드 DANK YARD · 가장 한국적인 외국 양조장</span><span>서울 용산구 신흥로5길 11, 2층 · @dankyard_kr</span></div>
+</footer>
+
+<script>
+{
+const taps=[
+ ["해방촌을 마셔라","Drink HBC","서울 해방촌 Haebangchon · Lager 5.2%","Lime, Drinkable, Signature, Seoul My Soul","11,000",1],
+ ["라거","","가평 Gapyeong · Lager 4.5%","Flower, Summer, Sensitive","10,000"],
+ ["느긋","","서울 Seoul · Witbier 4.3%","Silky, Comfortable","12,000"],
+ ["호떡 임페리얼 스타우트","","제주 Jeju · Imperial Stout 10%","Cinnamon, Bread, Oak, Bitter","16,500"],
+ ["웨스트코스트 헤이지 IPA","","수원 Suwon · IPA 7%","Citrus, Orange, Grapefruit, Apricot","16,500"],
+ ["바질 사워","","가평 Gapyeong · Sour 7%","Basil, Sour, Juice","13,000"],
+ ["바이젠복","","가평 Gapyeong · Weizenbock 7%","Silky, Creamy, Cognac","13,500"],
+ ["엠버 에일","","충청도 Chungcheong · Amber Ale 7.5%","Strawberry Jam, Sweet, Winter Season","13,500"],
+ ["로덴바흐 그랑 크뤼","","벨기에 Belgium · Flanders Red Ale","Red Wine, Sour, Oak, Balsamic, Premium","18,500"]
+];
+document.getElementById('taps').innerHTML=taps.map((t,i)=>`<li${t[5]?' class="sig"':''}><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${t[0]}${t[1]?` <span class="en">${t[1]}</span>`:''}</h3><span class="p">${t[4]}</span><span class="meta">${t[2]}</span><span class="note">${t[3]}</span></li>`).join('');
+const towns=[["가평 Gapyeong",3],["서울 Seoul",2,1],["제주 Jeju",1],["수원 Suwon",1],["충청도 Chungcheong",1],["벨기에 Belgium",1]];
+document.getElementById('bars').innerHTML=towns.map(t=>`<div class="bar${t[2]?' h':''}"><span>${t[0]}</span><i style="width:${t[1]/3*100}%"></i><b>${t[1]}</b></div>`).join('');
+}
+</script>
+</body>
+</html>
